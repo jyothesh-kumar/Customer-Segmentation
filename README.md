@@ -40,5 +40,4 @@ To identify different customer groups based on purchasing behaviour and help bus
 ## Conclusion
 This project demonstrates how machine learning can help businesses understand customer behaviour and make better data-driven decisions.
 
-**Module:** M516 – Business Project in Big Data & AI  
-**University:** GISMA Business School
+
