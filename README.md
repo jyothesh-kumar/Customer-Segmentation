@@ -1,5 +1,4 @@
-# Customer-Segmentation
-Customer segmentation using K-Means and Hierarchical Clustering
+
 # Customer Segmentation Using Machine Learning
 
 ## About the Project
